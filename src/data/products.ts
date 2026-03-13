@@ -1,0 +1,58 @@
+import type { Product } from '../types/catalog'
+
+export const products: Product[] = [
+  {
+    id: 'clasicos',
+    name: 'Tequeños Clásicos',
+    description: 'Masa dorada y queso fundente. El infaltable para reuniones y antojos.',
+    price: 9500,
+    image: '/images/tequenos-crema.png',
+    badge: 'Más pedido',
+    unitLabel: 'Caja x6',
+  },
+  {
+    id: 'guayaba',
+    name: 'Tequeños de Guayaba',
+    description: 'Dulce-salado equilibrado para sumar un perfil distinto al catálogo.',
+    price: 10800,
+    image: '/images/tequenos-tabla.png',
+    badge: 'Nuevo',
+    unitLabel: 'Caja x6',
+  },
+  {
+    id: 'empanada-mechada',
+    name: 'Empanada de Carne Mechada',
+    description: 'Masa crocante y relleno abundante con sabor bien casero.',
+    price: 4200,
+    image: '/images/empanadas-reales.png',
+    badge: 'Favorita',
+    unitLabel: 'Por unidad',
+  },
+  {
+    id: 'empanada-queso',
+    name: 'Empanada Andina',
+    description: 'Queso, maíz y textura suave en una versión amable y comercial.',
+    price: 3900,
+    image: '/images/empanadas-reales.png',
+    badge: 'Top venta',
+    unitLabel: 'Por unidad',
+  },
+  {
+    id: 'golfeado',
+    name: 'Golfeado Glaseado',
+    description: 'Postre venezolano de masa especiada, brillo dorado y look premium.',
+    price: 6800,
+    image: '/images/golfeado-glaseado.jpg',
+    badge: 'Dulce',
+    unitLabel: 'Por porción',
+  },
+  {
+    id: 'mini-fiesta',
+    name: 'Combo Mini Fiesta',
+    description: 'Selección mixta para mostrar volumen, variedad y venta por ocasión.',
+    price: 18900,
+    image: '/images/tequenos-tabla.png',
+    badge: 'Combo',
+    unitLabel: 'Pack degustación',
+  },
+]

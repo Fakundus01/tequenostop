@@ -1,0 +1,20 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="40" fill="#FFF7EF"/>
+  <rect x="42" y="42" width="1116" height="816" rx="30" fill="url(#bg)"/>
+  <text x="82" y="126" fill="#FFF7EF" font-family="Arial, sans-serif" font-size="42" font-weight="800">TEQUEÑOS DE GUAYABA</text>
+  <text x="82" y="176" fill="#FFE8C4" font-family="Arial, sans-serif" font-size="24">Asset placeholder para demo comercial.</text>
+  <g transform="translate(462 170) rotate(-8)">
+    <rect x="-70" y="120" width="460" height="96" rx="48" fill="#F4BF49"/>
+    <rect x="-20" y="250" width="460" height="96" rx="48" fill="#D94841"/>
+    <rect x="38" y="380" width="460" height="96" rx="48" fill="#FFD466"/>
+    <rect x="12" y="138" width="96" height="60" rx="30" fill="#FFF5E3"/>
+    <rect x="62" y="268" width="96" height="60" rx="30" fill="#FFF5E3"/>
+    <rect x="118" y="398" width="96" height="60" rx="30" fill="#FFF5E3"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="66" y1="56" x2="1130" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#701415"/>
+      <stop offset="1" stop-color="#B71C1C"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,23 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" rx="56" fill="#181312"/>
+  <rect x="56" y="56" width="1488" height="988" rx="44" fill="url(#bg)"/>
+  <path d="M1042 228C1222 168 1404 300 1470 474C1522 612 1468 790 1326 874C1182 958 980 924 860 822C724 706 714 520 788 392C846 292 932 264 1042 228Z" fill="#111111" fill-opacity="0.22"/>
+  <rect x="116" y="114" width="420" height="54" rx="27" fill="#F4BF49"/>
+  <text x="326" y="149" text-anchor="middle" fill="#58100E" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">EMPANADAS VENEZOLANAS</text>
+  <text x="116" y="254" fill="#FFF8F1" font-family="Arial, sans-serif" font-size="86" font-weight="900">Volumen, textura</text>
+  <text x="116" y="338" fill="#FFF8F1" font-family="Arial, sans-serif" font-size="86" font-weight="900">y rellenos generosos.</text>
+  <text x="116" y="418" fill="#FFE8C4" font-family="Arial, sans-serif" font-size="34">Mock visual listo para que cambies por fotos del producto.</text>
+  <g transform="translate(858 224)">
+    <path d="M194 486C118 486 56 426 56 350C56 206 198 128 428 128C558 128 688 194 784 316C726 446 612 536 462 566C376 584 294 486 194 486Z" fill="#F7C75C"/>
+    <path d="M192 438C132 438 84 390 84 330C84 216 202 154 392 154C502 154 612 210 696 312C646 416 552 488 428 514C352 530 286 438 192 438Z" fill="#EFAB34"/>
+    <path d="M218 416C182 416 150 394 132 360C108 314 122 260 166 228C232 180 322 160 424 160C516 160 602 212 666 294C624 362 556 416 472 448C390 480 302 416 218 416Z" fill="#FFE5AE"/>
+    <path d="M210 300C290 256 396 246 514 276" stroke="#BF7A19" stroke-width="22" stroke-linecap="round" stroke-dasharray="4 28"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="104" y1="96" x2="1522" y2="1028" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D22E1E"/>
+      <stop offset="0.5" stop-color="#B71C1C"/>
+      <stop offset="1" stop-color="#52220F"/>
+    </linearGradient>
+  </defs>
+</svg>

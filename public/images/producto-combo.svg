@@ -1,0 +1,20 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="40" fill="#FFF7EF"/>
+  <rect x="42" y="42" width="1116" height="816" rx="30" fill="url(#bg)"/>
+  <text x="82" y="126" fill="#FFF7EF" font-family="Arial, sans-serif" font-size="42" font-weight="800">COMBO MINI FIESTA</text>
+  <text x="82" y="176" fill="#FFE8C4" font-family="Arial, sans-serif" font-size="24">Mock para packs, promos o degustaciones.</text>
+  <g transform="translate(190 242)">
+    <rect x="0" y="268" width="250" height="64" rx="32" fill="#F4BF49"/>
+    <rect x="50" y="182" width="250" height="64" rx="32" fill="#FFCF6A"/>
+    <rect x="108" y="96" width="250" height="64" rx="32" fill="#F0A42C"/>
+    <path d="M482 328C422 328 378 282 378 222C378 108 496 34 686 34C808 34 922 88 1006 190C954 284 868 348 748 376C674 394 580 328 482 328Z" fill="#FFE29A"/>
+    <path d="M508 300C462 300 428 274 410 240C386 196 398 144 438 112C504 60 592 42 694 42C778 42 860 76 928 140C878 226 800 282 708 312C640 334 582 300 508 300Z" fill="#F7C75C"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="66" y1="56" x2="1130" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111111"/>
+      <stop offset="0.52" stop-color="#5B2012"/>
+      <stop offset="1" stop-color="#B71C1C"/>
+    </linearGradient>
+  </defs>
+</svg>

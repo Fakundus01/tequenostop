@@ -1,0 +1,30 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" rx="56" fill="#1D1411"/>
+  <rect x="56" y="56" width="1488" height="988" rx="44" fill="url(#bg)"/>
+  <circle cx="1270" cy="276" r="224" fill="#FFF0B6" fill-opacity="0.18"/>
+  <circle cx="1196" cy="760" r="156" fill="#B71C1C" fill-opacity="0.18"/>
+  <rect x="116" y="116" width="330" height="54" rx="27" fill="#FFF3D6"/>
+  <text x="281" y="151" text-anchor="middle" fill="#7B120F" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">POSTRE VENEZOLANO</text>
+  <text x="116" y="250" fill="#FFF8F1" font-family="Arial, sans-serif" font-size="86" font-weight="900">Un cierre dulce</text>
+  <text x="116" y="334" fill="#FFF8F1" font-family="Arial, sans-serif" font-size="86" font-weight="900">que hace crecer la carta.</text>
+  <text x="116" y="414" fill="#FFE8C4" font-family="Arial, sans-serif" font-size="34">Placeholder sofisticado para golfeados, quesillo o brownie tropical.</text>
+  <g transform="translate(930 210)">
+    <rect x="26" y="508" width="418" height="80" rx="28" fill="#FFF2D9"/>
+    <path d="M100 504C100 382 194 284 318 284C442 284 536 382 536 504H100Z" fill="#593B23"/>
+    <path d="M128 490C128 390 210 308 318 308C426 308 508 390 508 490H128Z" fill="#8B5A2B"/>
+    <path d="M148 472C148 392 218 324 318 324C418 324 488 392 488 472H148Z" fill="#B97436"/>
+    <path d="M202 228C202 164 254 112 318 112C382 112 434 164 434 228C434 292 382 344 318 344C254 344 202 292 202 228Z" fill="#F5D27C"/>
+    <path d="M164 236C196 182 256 146 322 146C388 146 450 182 480 236C442 256 382 270 322 270C262 270 202 256 164 236Z" fill="#F9E4A8"/>
+    <path d="M248 110C248 76 276 48 310 48H326C360 48 388 76 388 110V146H248V110Z" fill="#FFF0C6"/>
+    <circle cx="264" cy="368" r="18" fill="#FFF4E3"/>
+    <circle cx="366" cy="392" r="16" fill="#FFF4E3"/>
+    <circle cx="430" cy="350" r="14" fill="#FFF4E3"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="84" y1="88" x2="1518" y2="1026" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B71C1C"/>
+      <stop offset="0.48" stop-color="#3A1B15"/>
+      <stop offset="1" stop-color="#111111"/>
+    </linearGradient>
+  </defs>
+</svg>

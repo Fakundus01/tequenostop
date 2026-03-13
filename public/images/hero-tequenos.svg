@@ -1,0 +1,28 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" rx="56" fill="#20140F"/>
+  <rect x="56" y="56" width="1488" height="988" rx="44" fill="url(#bg)"/>
+  <circle cx="1302" cy="228" r="214" fill="#F4BF49" fill-opacity="0.28"/>
+  <circle cx="292" cy="862" r="238" fill="#FFF2D8" fill-opacity="0.18"/>
+  <rect x="118" y="116" width="382" height="54" rx="27" fill="#FFF1D8" fill-opacity="0.94"/>
+  <text x="309" y="151" text-anchor="middle" fill="#7B120F" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">TEQUEÑOS ESTRELLA</text>
+  <text x="118" y="250" fill="#FFF8F1" font-family="Arial, sans-serif" font-size="92" font-weight="900">Crujientes, dorados</text>
+  <text x="118" y="340" fill="#FFF8F1" font-family="Arial, sans-serif" font-size="92" font-weight="900">y listos para vender.</text>
+  <text x="118" y="420" fill="#FCE2BF" font-family="Arial, sans-serif" font-size="34">Placeholder premium para reemplazar por foto real.</text>
+  <g transform="translate(880 250) rotate(-12)">
+    <rect x="-54" y="52" width="492" height="112" rx="56" fill="#F4BF49"/>
+    <rect x="-18" y="186" width="492" height="112" rx="56" fill="#F0A42C"/>
+    <rect x="28" y="322" width="492" height="112" rx="56" fill="#FFD36A"/>
+    <rect x="92" y="458" width="492" height="112" rx="56" fill="#F7B748"/>
+    <rect x="8" y="70" width="110" height="76" rx="38" fill="#FFF5E3" fill-opacity="0.88"/>
+    <rect x="54" y="204" width="110" height="76" rx="38" fill="#FFF5E3" fill-opacity="0.88"/>
+    <rect x="98" y="340" width="110" height="76" rx="38" fill="#FFF5E3" fill-opacity="0.88"/>
+    <rect x="162" y="476" width="110" height="76" rx="38" fill="#FFF5E3" fill-opacity="0.88"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="88" y1="102" x2="1510" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B71C1C"/>
+      <stop offset="0.58" stop-color="#7A1212"/>
+      <stop offset="1" stop-color="#241713"/>
+    </linearGradient>
+  </defs>
+</svg>

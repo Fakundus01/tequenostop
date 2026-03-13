@@ -1,0 +1,17 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="40" fill="#FFF7EF"/>
+  <rect x="42" y="42" width="1116" height="816" rx="30" fill="url(#bg)"/>
+  <text x="82" y="126" fill="#FFF7EF" font-family="Arial, sans-serif" font-size="42" font-weight="800">EMPANADA ANDINA</text>
+  <text x="82" y="176" fill="#FFE8C4" font-family="Arial, sans-serif" font-size="24">Placeholder fácil de reemplazar.</text>
+  <g transform="translate(410 170)">
+    <path d="M104 476C44 476 0 430 0 370C0 256 118 182 308 182C430 182 544 236 628 338C576 432 490 496 370 524C296 542 202 476 104 476Z" fill="#F7C75C"/>
+    <path d="M130 448C84 448 50 422 32 388C8 344 20 292 60 260C126 208 214 190 316 190C400 190 482 224 550 288C500 374 422 430 330 460C262 482 204 448 130 448Z" fill="#FFDF8D"/>
+    <path d="M120 338C214 292 324 290 438 326" stroke="#B8711F" stroke-width="18" stroke-linecap="round" stroke-dasharray="4 24"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="66" y1="56" x2="1130" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B71C1C"/>
+      <stop offset="1" stop-color="#411A12"/>
+    </linearGradient>
+  </defs>
+</svg>
